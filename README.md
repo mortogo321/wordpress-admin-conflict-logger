@@ -54,7 +54,7 @@ bun run lint       # Biome check
 bun run test       # Vitest: 9 tests (ignore rules, dedupe, queue cap, payload truncation)
 ```
 
-CI (`.github/workflows/ci.yml`) runs lint + test + Docker build on every push/PR; Dependabot tracks GitHub Actions, Composer, npm, and Docker weekly.
+CI (`.github/workflows/ci.yml`) runs lint + test + Docker build on every push/PR.
 
 ## Structure
 
